@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    int number = 371,count = 0,rem,cnt,q,result = 0,mul = 1;
+    int number = 371,count = 0,rem,cnt,q,result = 0,multiplicative = 1;
     q = number;
     while(q != 0)
     {
@@ -15,13 +15,13 @@ int main()
         rem =  q % 10;
         while(cnt != 0)
         {
-            mul = mul * rem;
+            multiplicative = multiplicative * rem;
             cnt--;
         }
         result = result + mul;
         q = q/10;
         cnt = count;
-        mul = 1;
+        multiplicative = 1;
     }
     if(result == number)
     {
