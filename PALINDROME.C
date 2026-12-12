@@ -2,7 +2,7 @@
 int main()
 {
     int result = 0;
-    int number = 1221;
+    int number = 3553;
     int  q = number;
     while (q != 0)
     {
