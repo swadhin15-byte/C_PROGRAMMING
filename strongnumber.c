@@ -1,8 +1,8 @@
 #include<stdio.h>
 int main()
 {
-    int number = 145, q,fact = 1,result= 0;
-    q = number;
+    int num = 145, q,fact = 1,result= 0;
+    q = num;
     while(q != 0)
     {
         int rem = q % 10;
@@ -14,7 +14,7 @@ int main()
         fact = 1;
         q = q/10;
     }
-    if(result == number)
+    if(result == num)
     {
         printf("it is a strong number");
 
