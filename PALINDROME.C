@@ -8,7 +8,7 @@ int main()
     {
         int remainder = q % 10;
         result = result * 10 + remainder;
-        q = q / 10;
+        q = q /  10;
     }
    
     if (result == number)
